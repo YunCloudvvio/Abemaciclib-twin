@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+platemo/PlatEMO_oct/
+results/
+results_*/
+analysis/
+analysis_*/
+
+# The calibrated parameters are part of the repository, so that a dosing policy can be
+# evaluated and every analysis reproduced without repeating the calibration.
+# Only the simulation outputs of the calibration search are left out.
+calibration/*
+!calibration/.gitkeep
+!calibration/*.json
+!calibration/stage12_time_archive.npz
+!calibration/stage12_exposure_archive.npz
