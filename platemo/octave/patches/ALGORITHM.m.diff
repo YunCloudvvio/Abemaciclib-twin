@@ -1,0 +1,41 @@
+--- a/Algorithms/ALGORITHM.m
++++ b/Algorithms/ALGORITHM.m
+@@ -1,4 +1,4 @@
+-classdef ALGORITHM < handle & matlab.mixin.Heterogeneous
++classdef ALGORITHM < handle
+ %ALGORITHM - The superclass of algorithms.
+ %
+ %   This is the superclass of algorithms. An object of ALGORITHM stores the
+@@ -42,7 +42,7 @@
+         metric;                         % Metric values of current populations
+         starttime;                      % Used for runtime recording
+     end
+-    methods(Access = protected)
++    methods  % OCTAVE PATCH P2: constructor public (was Access = protected)
+         function obj = ALGORITHM(varargin)
+         %ALGORITHM - The constructor of ALGORITHM.
+         %
+@@ -97,6 +97,14 @@
+         %   ALGORITHM, which is usually called by ALGORITHM.Solve.
+         end
+     end
++    methods  % OCTAVE PATCH P5: settings applied after construction (see PROBLEM.m)
++        function obj = OctSet(obj,varargin)
++            isStr = find(cellfun(@ischar,varargin(1:end-1))&~cellfun(@isempty,varargin(2:end)));
++            for i = isStr(ismember(varargin(isStr),{'parameter','save','run','metName','outputFcn'}))
++                obj.(varargin{i}) = varargin{i+1};
++            end
++        end
++    end
+     methods(Access = protected, Sealed)
+         function nofinish = NotTerminated(obj,Population)
+         %NotTerminated - The function called after each generation of the
+@@ -122,7 +130,7 @@
+             num   = max(1,abs(obj.save));
+             index = max(1,min(min(num,size(obj.result,1)+1),ceil(num*obj.pro.FE/obj.pro.maxFE)));
+             obj.result(index,:) = {obj.pro.FE,Population};
+-            drawnow('limitrate');
++            % OCTAVE PATCH P4: drawnow('limitrate') removed (headless)
+             obj.outputFcn(obj,obj.pro);
+             nofinish = obj.pro.FE < obj.pro.maxFE;
+             assert(nofinish,'PlatEMO:Termination','');

@@ -1,0 +1,39 @@
+--- a/Problems/PROBLEM.m
++++ b/Problems/PROBLEM.m
+@@ -1,4 +1,4 @@
+-classdef PROBLEM < handle & matlab.mixin.Heterogeneous
++classdef PROBLEM < handle
+ %PROBLEM - The superclass of problems.
+ %
+ %   This is the superclass of problems. An object of PROBLEM stores all the
+@@ -59,7 +59,7 @@
+         PF;                   	% Image of Pareto front
+         parameter  = {};       	% Other parameters of the problem
+     end
+-    methods(Access = protected)
++    methods  % OCTAVE PATCH P2: constructor public (was Access = protected)
+         function obj = PROBLEM(varargin)
+         %PROBLEM - The constructor of PROBLEM.
+         %
+@@ -329,6 +329,21 @@
+             end
+         end
+     end
++    methods  % OCTAVE PATCH P5: Octave's implicit subclass constructors drop their arguments,
++        % so settings are applied after construction with OctSet (same logic as the constructor).
++        function obj = OctSet(obj,varargin)
++            % reset what the default construction already filled in (Setting tests isempty(obj.M/D))
++            obj.M = []; obj.D = []; obj.parameter = {};
++            obj.lower = 0; obj.upper = 1; obj.encoding = 1;
++            isStr = find(cellfun(@ischar,varargin(1:end-1))&~cellfun(@isempty,varargin(2:end)));
++            for i = isStr(ismember(varargin(isStr),{'N','M','D','maxFE','maxRuntime','parameter'}))
++                obj.(varargin{i}) = varargin{i+1};
++            end
++            obj.Setting();
++            obj.optimum = obj.GetOptimum(10000);
++            obj.PF      = obj.GetPF();
++        end
++    end
+ 	methods(Access = protected, Sealed)
+         function varargout = ParameterSet(obj,varargin)
+         %ParameterSet - Obtain the parameters of the problem.
