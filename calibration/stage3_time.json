@@ -1,0 +1,83 @@
+{
+  "structure": "time",
+  "toxicity_source": "calibration/stage12_time.json",
+  "parameters": {
+    "e_ai": 0.03241298160813833,
+    "hazard_mult": 0.8937129794024498
+  },
+  "fit_loss": 0.009508276426545658,
+  "control_fit": {
+    "simulated": {
+      "median_pfs_months": 14.771098172197828,
+      "orr_confirmed": 39.26338594862272,
+      "pfs_12m": 56.09499999999999,
+      "pfs_24m": 38.015
+    },
+    "target": {
+      "median_pfs_months": 14.76,
+      "orr_confirmed": 40.2
+    }
+  },
+  "abemaciclib_heldout": {
+    "simulated": {
+      "median_pfs_months": 24.942186995125113,
+      "orr_confirmed": 68.62525648199963,
+      "pfs_12m": 68.50500000000001,
+      "pfs_24m": 52.16
+    },
+    "target": {
+      "median_pfs_months": 28.18,
+      "median_pfs_ci": [
+        23.5,
+        null
+      ],
+      "orr_confirmed": 55.4
+    }
+  },
+  "abemaciclib_toxicity": {
+    "anc3_lab": 24.240000000000002,
+    "anc4_lab": 4.0649999999999995,
+    "anc3_true": 26.125,
+    "anc3_first_day": 29.0,
+    "anc3_onset_days": 19.91103555824979,
+    "anc3_duration_days": 26.649243901566226,
+    "anc3_duration_lab": 14.000000000003668,
+    "diar_any": 84.975,
+    "diar_g2": 26.529999999999998,
+    "diar_g3": 12.155000000000001,
+    "diar_onset_days": 8.050571755793758,
+    "held_diar": 16.125,
+    "reduced_diar": 13.07,
+    "held_anc": 11.03,
+    "reduced_anc": 8.825,
+    "reduced_any": 40.43,
+    "reduced_ae": 40.43,
+    "reduced_other_ae": 23.53,
+    "discontinued": 13.425,
+    "median_pfs_months": 24.942186995125113,
+    "median_pfs_smooth_months": 24.908550563955995,
+    "median_rdi": 0.996955514365153
+  },
+  "monarch2_reproduction": {
+    "monarch2": {
+      "simulated": {
+        "median_pfs_months": 19.16559736558811,
+        "orr_confirmed": 50.26573426573427
+      },
+      "target": {
+        "median_pfs_months": 16.4,
+        "orr_confirmed": 48.1
+      }
+    },
+    "monarch2_control": {
+      "simulated": {
+        "median_pfs_months": 9.32966992490673,
+        "orr_confirmed": 15.643356643356643
+      },
+      "target": {
+        "median_pfs_months": 9.3,
+        "orr_confirmed": 21.3
+      }
+    }
+  }
+}

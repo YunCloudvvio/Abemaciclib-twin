@@ -1,0 +1,569 @@
+{
+  "structure": "time",
+  "parameters": {
+    "anc_slope": 0.3147334453522886,
+    "anc_slope_cv": 0.19267290276672913,
+    "q01": 0.06796946088850202,
+    "q12": 0.03250558709168003,
+    "q23": 0.014804037150814207,
+    "tolerance": 0.025742580578281375,
+    "beta": 2.0217284421704544,
+    "g2_rule_frac": 0.11098007267519978,
+    "anc3_rule_frac": 0.3526133807395821,
+    "m1_hazard_mult": 1.8124700905332913,
+    "oth_red": 0.008263517220461388,
+    "oth_disc": 0.0001666448956834835,
+    "oth_k": 0.03279855642354087,
+    "m2_force_median": 61.311666820704176
+  },
+  "fit_loss": 16.056132321837218,
+  "n_fit": 3000,
+  "n_check": 20000,
+  "n_evaluations": 22605,
+  "n_accepted": 5169,
+  "trials": {
+    "monarch1": {
+      "anc3_lab": {
+        "simulated": 36.34,
+        "target": 26.9,
+        "used_for_fit": true
+      },
+      "anc4_lab": {
+        "simulated": 8.58,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_true": {
+        "simulated": 39.57,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_first_day": {
+        "simulated": 29.0,
+        "target": [
+          29.0,
+          34.0
+        ],
+        "used_for_fit": false
+      },
+      "anc3_onset_days": {
+        "simulated": 18.57,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_duration_days": {
+        "simulated": 21.83,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_duration_lab": {
+        "simulated": 14.0,
+        "target": [
+          10.0,
+          16.0
+        ],
+        "used_for_fit": false
+      },
+      "diar_any": {
+        "simulated": 88.9,
+        "target": 90.2,
+        "used_for_fit": true
+      },
+      "diar_g2": {
+        "simulated": 30.96,
+        "target": 28.8,
+        "used_for_fit": true
+      },
+      "diar_g3": {
+        "simulated": 21.82,
+        "target": 19.7,
+        "used_for_fit": true
+      },
+      "diar_onset_days": {
+        "simulated": 5.9,
+        "target": 7.0,
+        "used_for_fit": true
+      },
+      "held_diar": {
+        "simulated": 26.6,
+        "target": 24.0,
+        "used_for_fit": true
+      },
+      "reduced_diar": {
+        "simulated": 20.54,
+        "target": 20.0,
+        "used_for_fit": true
+      },
+      "held_anc": {
+        "simulated": 18.68,
+        "target": 16.0,
+        "used_for_fit": true
+      },
+      "reduced_anc": {
+        "simulated": 13.05,
+        "target": 11.0,
+        "used_for_fit": true
+      },
+      "reduced_any": {
+        "simulated": 47.98,
+        "target": null,
+        "used_for_fit": false
+      },
+      "reduced_ae": {
+        "simulated": 47.98,
+        "target": 49.0,
+        "used_for_fit": true
+      },
+      "reduced_other_ae": {
+        "simulated": 24.66,
+        "target": null,
+        "used_for_fit": false
+      },
+      "discontinued": {
+        "simulated": 6.03,
+        "target": 8.0,
+        "used_for_fit": true
+      },
+      "median_pfs_months": {
+        "simulated": 5.68,
+        "target": 6.0,
+        "used_for_fit": false
+      },
+      "median_pfs_smooth_months": {
+        "simulated": 6.09,
+        "target": 6.0,
+        "used_for_fit": true
+      },
+      "median_rdi": {
+        "simulated": 1.08,
+        "target": null,
+        "used_for_fit": false
+      }
+    },
+    "monarch2": {
+      "anc3_lab": {
+        "simulated": 27.97,
+        "target": 32.5,
+        "used_for_fit": true
+      },
+      "anc4_lab": {
+        "simulated": 5.44,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_true": {
+        "simulated": 29.93,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_first_day": {
+        "simulated": 29.0,
+        "target": [
+          29.0,
+          34.0
+        ],
+        "used_for_fit": true
+      },
+      "anc3_onset_days": {
+        "simulated": 19.14,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_duration_days": {
+        "simulated": 24.35,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_duration_lab": {
+        "simulated": 15.78,
+        "target": [
+          10.0,
+          16.0
+        ],
+        "used_for_fit": true
+      },
+      "diar_any": {
+        "simulated": 86.44,
+        "target": 86.4,
+        "used_for_fit": true
+      },
+      "diar_g2": {
+        "simulated": 27.96,
+        "target": null,
+        "used_for_fit": false
+      },
+      "diar_g3": {
+        "simulated": 14.76,
+        "target": 13.4,
+        "used_for_fit": true
+      },
+      "diar_onset_days": {
+        "simulated": 7.24,
+        "target": 6.0,
+        "used_for_fit": true
+      },
+      "held_diar": {
+        "simulated": 18.67,
+        "target": 19.0,
+        "used_for_fit": true
+      },
+      "reduced_diar": {
+        "simulated": 14.83,
+        "target": 19.0,
+        "used_for_fit": true
+      },
+      "held_anc": {
+        "simulated": 13.44,
+        "target": 16.0,
+        "used_for_fit": true
+      },
+      "reduced_anc": {
+        "simulated": 10.6,
+        "target": 10.0,
+        "used_for_fit": true
+      },
+      "reduced_any": {
+        "simulated": 54.19,
+        "target": null,
+        "used_for_fit": false
+      },
+      "reduced_ae": {
+        "simulated": 42.77,
+        "target": 43.0,
+        "used_for_fit": true
+      },
+      "reduced_other_ae": {
+        "simulated": 24.15,
+        "target": null,
+        "used_for_fit": false
+      },
+      "discontinued": {
+        "simulated": 8.69,
+        "target": 9.0,
+        "used_for_fit": true
+      },
+      "median_pfs_months": {
+        "simulated": 19.22,
+        "target": 16.4,
+        "used_for_fit": false
+      },
+      "median_pfs_smooth_months": {
+        "simulated": 18.14,
+        "target": null,
+        "used_for_fit": false
+      },
+      "median_rdi": {
+        "simulated": 1.0,
+        "target": null,
+        "used_for_fit": false
+      },
+      "on_200mg_days": {
+        "simulated": 34.0,
+        "target": 34.0,
+        "used_for_fit": true
+      },
+      "reductions_0_1_2_3plus": {
+        "simulated": [
+          0.458,
+          0.395,
+          0.128,
+          0.019
+        ],
+        "target": [
+          0.483,
+          0.306,
+          0.161,
+          0.05
+        ],
+        "used_for_fit": false
+      }
+    },
+    "monarch3": {
+      "anc3_lab": {
+        "simulated": 24.21,
+        "target": 21.9,
+        "used_for_fit": false
+      },
+      "anc4_lab": {
+        "simulated": 4.09,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_true": {
+        "simulated": 26.17,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_first_day": {
+        "simulated": 29.0,
+        "target": [
+          29.0,
+          34.0
+        ],
+        "used_for_fit": false
+      },
+      "anc3_onset_days": {
+        "simulated": 19.84,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_duration_days": {
+        "simulated": 26.88,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_duration_lab": {
+        "simulated": 14.0,
+        "target": [
+          10.0,
+          16.0
+        ],
+        "used_for_fit": false
+      },
+      "diar_any": {
+        "simulated": 85.28,
+        "target": 82.3,
+        "used_for_fit": false
+      },
+      "diar_g2": {
+        "simulated": 26.52,
+        "target": 30.3,
+        "used_for_fit": false
+      },
+      "diar_g3": {
+        "simulated": 12.53,
+        "target": 9.5,
+        "used_for_fit": false
+      },
+      "diar_onset_days": {
+        "simulated": 7.87,
+        "target": 8.0,
+        "used_for_fit": false
+      },
+      "held_diar": {
+        "simulated": 16.34,
+        "target": 15.0,
+        "used_for_fit": false
+      },
+      "reduced_diar": {
+        "simulated": 13.18,
+        "target": 13.0,
+        "used_for_fit": false
+      },
+      "held_anc": {
+        "simulated": 11.24,
+        "target": 16.0,
+        "used_for_fit": false
+      },
+      "reduced_anc": {
+        "simulated": 8.88,
+        "target": 11.0,
+        "used_for_fit": false
+      },
+      "reduced_any": {
+        "simulated": 40.45,
+        "target": null,
+        "used_for_fit": false
+      },
+      "reduced_ae": {
+        "simulated": 40.45,
+        "target": 43.0,
+        "used_for_fit": false
+      },
+      "reduced_other_ae": {
+        "simulated": 23.16,
+        "target": null,
+        "used_for_fit": false
+      },
+      "discontinued": {
+        "simulated": 8.67,
+        "target": 13.0,
+        "used_for_fit": false
+      },
+      "median_pfs_months": {
+        "simulated": 19.33,
+        "target": 28.18,
+        "used_for_fit": false
+      },
+      "median_pfs_smooth_months": {
+        "simulated": 18.8,
+        "target": null,
+        "used_for_fit": false
+      },
+      "median_rdi": {
+        "simulated": 1.0,
+        "target": null,
+        "used_for_fit": false
+      }
+    },
+    "trade": {
+      "maintained_150_w12": {
+        "simulated": 73.65,
+        "target": 70.8,
+        "used_for_fit": false
+      },
+      "discontinued_w12": {
+        "simulated": 6.04,
+        "target": 6.7,
+        "used_for_fit": false
+      },
+      "reduced_w12": {
+        "simulated": 18.77,
+        "target": 13.5,
+        "used_for_fit": false
+      },
+      "not_reached_w12": {
+        "simulated": 1.54,
+        "target": 9.0,
+        "used_for_fit": false
+      },
+      "maintained_150_w24": {
+        "simulated": 64.28,
+        "target": 52.8,
+        "used_for_fit": false
+      },
+      "discontinued_w24": {
+        "simulated": 7.66,
+        "target": 18.0,
+        "used_for_fit": false
+      },
+      "reduced_w24": {
+        "simulated": 27.82,
+        "target": 32.6,
+        "used_for_fit": false
+      },
+      "not_reached_w24": {
+        "simulated": 13.33,
+        "target": 13.5,
+        "used_for_fit": false
+      },
+      "diar_g2plus_w24": {
+        "simulated": 24.09,
+        "target": 33.3,
+        "used_for_fit": false
+      },
+      "diar_g3_w24": {
+        "simulated": 4.89,
+        "target": 5.6,
+        "used_for_fit": false
+      },
+      "anc3_w24": {
+        "simulated": 25.52,
+        "target": 4.4,
+        "used_for_fit": false
+      },
+      "anc3_true_w24": {
+        "simulated": 26.33,
+        "target": null,
+        "used_for_fit": false
+      }
+    },
+    "monarche": {
+      "anc3_lab": {
+        "simulated": 26.04,
+        "target": 18.7,
+        "used_for_fit": false
+      },
+      "anc4_lab": {
+        "simulated": 4.12,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_true": {
+        "simulated": 27.05,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_first_day": {
+        "simulated": 29.0,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_onset_days": {
+        "simulated": 19.89,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_duration_days": {
+        "simulated": 24.91,
+        "target": null,
+        "used_for_fit": false
+      },
+      "anc3_duration_lab": {
+        "simulated": 14.0,
+        "target": null,
+        "used_for_fit": false
+      },
+      "diar_any": {
+        "simulated": 87.23,
+        "target": 84.0,
+        "used_for_fit": false
+      },
+      "diar_g2": {
+        "simulated": 27.15,
+        "target": null,
+        "used_for_fit": false
+      },
+      "diar_g3": {
+        "simulated": 12.8,
+        "target": 8.0,
+        "used_for_fit": false
+      },
+      "diar_onset_days": {
+        "simulated": 8.04,
+        "target": null,
+        "used_for_fit": false
+      },
+      "held_diar": {
+        "simulated": 16.45,
+        "target": 20.0,
+        "used_for_fit": false
+      },
+      "reduced_diar": {
+        "simulated": 14.06,
+        "target": 17.0,
+        "used_for_fit": false
+      },
+      "held_anc": {
+        "simulated": 12.22,
+        "target": 16.0,
+        "used_for_fit": false
+      },
+      "reduced_anc": {
+        "simulated": 10.3,
+        "target": 8.0,
+        "used_for_fit": false
+      },
+      "reduced_any": {
+        "simulated": 43.28,
+        "target": null,
+        "used_for_fit": false
+      },
+      "reduced_ae": {
+        "simulated": 43.28,
+        "target": 44.0,
+        "used_for_fit": false
+      },
+      "reduced_other_ae": {
+        "simulated": 24.05,
+        "target": null,
+        "used_for_fit": false
+      },
+      "discontinued": {
+        "simulated": 12.55,
+        "target": 19.0,
+        "used_for_fit": false
+      },
+      "median_pfs_smooth_months": {
+        "simulated": NaN,
+        "target": null,
+        "used_for_fit": false
+      },
+      "median_rdi": {
+        "simulated": 0.94,
+        "target": null,
+        "used_for_fit": false
+      }
+    }
+  }
+}
