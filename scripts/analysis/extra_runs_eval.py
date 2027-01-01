@@ -2,14 +2,14 @@
 on the test population of the main experiment and score them against its reference front.
 
 The reference front, ideal point and nadir point are those of analysis/metrics_<inst>.pkl, so the
-hypervolume of the extra runs is on the same scale as the published table. The script also reports how
+hypervolume of the extra runs is on the same scale as the main comparison. The script also reports how
 many solutions of the extra runs are non-dominated with respect to that reference front: if none is, the
 front would not change if the extra runs had been part of the main experiment, and the comparison is exact.
 
-    python scripts/analysis/extra_runs_eval.py --res results_rev_base --label baselines --inst P1,P2,P3,P4
-    python scripts/analysis/extra_runs_eval.py --res results_rev_margin --label margin --inst P1
+    python scripts/analysis/extra_runs_eval.py --res results_base --label baselines --inst P1,P2,P3,P4
+    python scripts/analysis/extra_runs_eval.py --res results_margin --label margin --inst P1
 
-Writes analysis/rev_<label>_<inst>.json.
+Writes analysis/<label>_<inst>.json.
 """
 import argparse
 import glob

@@ -57,7 +57,7 @@ def main():
               f"diarrhea {res['label']['diar_days']:.1f} d | knee: RMST {k['rmst']['diff']:+.2f} "
               f"({k['rmst']['lo']:+.2f},{k['rmst']['hi']:+.2f}), neutropenia {k['anc3']['diff']:+.1f} pp, "
               f"diarrhea {k['diar']['diff']:+.1f} d, feasible {k['feasible']}", flush=True)
-    with open(os.path.join(ROOT, "analysis", "rev_ensemble_P1.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(ROOT, "analysis", "ensemble_rules_P1.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, indent=2)
 
 

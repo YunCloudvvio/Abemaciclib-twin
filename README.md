@@ -40,10 +40,11 @@ No patient-level data are used anywhere: every input is a published trial summar
 3. [The optimization problems](#the-optimization-problems)
 4. [Algorithms](#algorithms)
 5. [Repository layout](#repository-layout)
-6. [Reproducing the study](#reproducing-the-study)
-7. [Random seeds](#random-seeds)
-8. [Third-party code](#third-party-code)
-9. [License](#license)
+6. [Where the clinical numbers come from](#where-the-clinical-numbers-come-from)
+7. [Reproducing the study](#reproducing-the-study)
+8. [Random seeds](#random-seeds)
+9. [Third-party code](#third-party-code)
+10. [License](#license)
 
 ## Quick start
 
@@ -207,9 +208,29 @@ Deb's rule over everything evaluated so far, truncated to the population size by
 | `mosi/SOURCES.md` | Paper, repository and commit of each original code |
 | `jobs/` | PBS job scripts of the steps below |
 | `calibration/` | Calibrated parameters: the search archive, three ensembles of 20 parameter sets, first-line parameters |
+| `data/clinical_inputs.csv` | Every published clinical value the model is built on, with its source and how it was extracted |
 | `tests/` | Unit tests |
 
-Simulation outputs are not distributed; everything needed to regenerate them is.
+Simulation outputs and the results of the analyses are not distributed; everything needed to
+regenerate them is.
+
+## Where the clinical numbers come from
+
+`data/clinical_inputs.csv` has one row per published value the model is built on, 111 of them. Each row
+gives the trial or analysis the value comes from, the full reference, the table, figure or section that
+carries it, the number of patients it is computed on, the dose and disease setting, the value and its
+unit, whether the event was ascertained from laboratory measurements or reported by the investigator,
+what the value is used for, and how it was extracted from the source.
+
+```bash
+python scripts/check_clinical_inputs.py
+# 111 rows in the data file, 97 values checked against the model
+# all checked values agree
+```
+
+The check compares every listed value with the constant the simulation reads and fails when the two
+disagree, so the documented provenance cannot drift away from the code. No individual patient data are
+used anywhere: every value is a summary statistic of a published report.
 
 ## Reproducing the study
 
@@ -326,7 +347,10 @@ MARGIN=0.01 RES=results_margin    qsub -v TASKS=tasks_top3.txt,FIRST=1,LAST=30 j
 
 python scripts/analysis/extra_runs_eval.py --res results_base --label baselines --inst P1,P2,P3,P4
 python scripts/analysis/baseline_stats.py --inst P1,P2,P3,P4
+python scripts/analysis/extra_runs_eval.py --res results_batch1000 --label batch1000 --inst P1
+python scripts/analysis/extra_runs_eval.py --res results_margin --label margin --inst P1
 ```
+
 
 ### 6. Alternative ensembles and correlated patients
 
@@ -340,6 +364,23 @@ python scripts/analysis/covariate_correlation.py
 `ensemble_rules.py` re-evaluates the representative policies under each ensemble;
 `covariate_correlation.py` imposes a rank correlation between the quantities that drive exposure and
 the two toxicities, leaving every marginal distribution unchanged.
+
+
+### 7. Policies evaluated unchanged, and the exported results
+
+The representative policies are also evaluated without any re-optimization, in the main setting and in
+every scenario, and with the between-patient variability of the tumor growth rate changed within the
+bootstrap interval of its source:
+
+```bash
+python scripts/analysis/fixed_policy_eval.py
+```
+
+Every numeric result of the steps above can then be written out as comma-separated values:
+
+```bash
+python scripts/analysis/export_numeric_results.py
+```
 
 ## Random seeds
 
